@@ -1,0 +1,22 @@
+.{
+    .name = .faker_zig,
+    .version = "0.1.0",
+    .minimum_zig_version = "0.17.1",
+    .fingerprint = 0x2a4aaf9bf01d7d4d,
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "README.md",
+        "examples",
+        "src",
+        "tests",
+    },
+    .dependencies = .{
+        .faker = .{
+            .path = "..",
+        },
+        .lacuna = .{
+            .path = "../../lacuna",
+        },
+    },
+}

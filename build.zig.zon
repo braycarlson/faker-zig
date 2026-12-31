@@ -1,0 +1,20 @@
+.{
+    .name = .faker,
+    .version = "0.1.0",
+    .minimum_zig_version = "0.17.1",
+    .fingerprint = 0xb1c94ea5fc1e0a58,
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "LICENSE",
+        "src",
+    },
+    .dependencies = .{
+        .alias = .{
+            .path = "../alias-zig",
+        },
+        .bounded = .{
+            .path = "../bounded-zig",
+        },
+    },
+}

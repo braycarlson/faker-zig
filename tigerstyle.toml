@@ -1,0 +1,7 @@
+select = ["ALL"]
+ignore = ["TS046"]
+
+[extend-per-file-ignores]
+"python/examples/*.py" = ["TS004"]
+"python/tests/*.py" = ["TS004"]
+"tools/generate.py" = ["TS004", "TS016"]

@@ -1,0 +1,7 @@
+select = ["ALL"]
+ignore = ["TS046"]
+extend-exclude = [".zig-cache/**", "zig-out/**"]
+
+[extend-per-file-ignores]
+"examples/*.py" = ["TS004"]
+"tests/*.py" = ["TS004"]

@@ -1,0 +1,13 @@
+extend = "../ruff.toml"
+
+[lint.per-file-ignores]
+"examples/**" = [
+    "INP001",
+    "S101",
+    "T201",
+]
+"tests/**" = [
+    "INP001",
+    "PLR2004",
+    "S101",
+]
